@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FlexStore Pro | Dynamic Interactive Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Notification Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Application Header -->
+    <header class="app-header">
+      <div class="header-container">
+        <a href="#" class="brand-logo"
+          >FlexStore <span class="pro-tag">Pro</span></a
+        >
+
+        <!-- Dynamic Controls Container -->
+        <div class="search-box-container">
+          <input
+            type="text"
+            id="search-input"
+            placeholder="Search catalog items..."
+            aria-label="Search Catalog"
+          />
+        </div>
+
+        <!-- Cart Status Anchor Widget -->
+        <div class="cart-widget" aria-label="Shopping Cart">
+          <span class="cart-icon">🛒</span>
+          <span id="cart-count" class="cart-badge">0</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-wrapper">
+      <!-- Interactive Controls Strip -->
+      <section class="controls-section">
+        <div class="filter-tabs" id="filter-tabs-container">
+          <button class="filter-btn active" data-category="all">
+            All Items
+          </button>
+          <button class="filter-btn" data-category="electronics">
+            Electronics
+          </button>
+          <button class="filter-btn" data-category="wearables">
+            Wearables
+          </button>
+          <button class="filter-btn" data-category="accessories">
+            Accessories
+          </button>
+        </div>
+      </section>
+
+      <!-- Dynamic Product Catalog Grid -->
+      <section class="catalog-section">
+        <!-- JavaScript targets this container directly -->
+        <div class="product-grid" id="catalog-grid">
+          <!-- Product 1 -->
+          <article class="product-card" data-item-category="electronics">
+            <div class="image-container">
+              <div class="fluid-image-placeholder">📸 Gadget Preview</div>
+            </div>
+            <div class="card-body">
+              <span class="category-tag">Electronics</span>
+              <h3 class="product-title">Quantum Wireless Headphones</h3>
+              <p class="product-desc">
+                Next-generation audio immersion with smart adaptive noise
+                cancellation tech.
+              </p>
+              <div class="card-footer">
+                <span class="price">$299.00</span>
+                <button class="add-cart-btn">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="product-card" data-item-category="wearables">
+            <div class="image-container">
+              <div class="fluid-image-placeholder">📸 Wearable Preview</div>
+            </div>
+            <div class="card-body">
+              <span class="category-tag">Wearables</span>
+              <h3 class="product-title">AeroFit Smartwatch v4</h3>
+              <p class="product-desc">
+                Ultra-thin health tracking matrix featuring continuous
+                bio-sensor analytics.
+              </p>
+              <div class="card-footer">
+                <span class="price">$189.00</span>
+                <button class="add-cart-btn">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article class="product-card" data-item-category="accessories">
+            <div class="image-container">
+              <div class="fluid-image-placeholder">📸 Minimalist Accessory</div>
+            </div>
+            <div class="card-body">
+              <span class="category-tag">Accessories</span>
+              <h3 class="product-title">MagSafe Leather Wallet</h3>
+              <p class="product-desc">
+                Premium eco-tanned leather sleeve with integrated digital
+                tracking shielding.
+              </p>
+              <div class="card-footer">
+                <span class="price">$59.00</span>
+                <button class="add-cart-btn">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article class="product-card" data-item-category="electronics">
+            <div class="image-container">
+              <div class="fluid-image-placeholder">📸 Office Setup</div>
+            </div>
+            <div class="card-body">
+              <span class="category-tag">Electronics</span>
+              <h3 class="product-title">Mechanical Studio Keyboard</h3>
+              <p class="product-desc">
+                Compact form factor layout with hot-swappable silent tactile
+                switches.
+              </p>
+              <div class="card-footer">
+                <span class="price">$145.00</span>
+                <button class="add-cart-btn">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Empty Results Placeholder State -->
+        <div id="empty-state" class="empty-state hidden">
+          <p>No inventory items match your criteria.</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Link Plain JavaScript File Logic at bottom to prevent render blocking -->
+    <script src="script.js"></script>
+  </body>
+</html>
